@@ -31,7 +31,7 @@ jobs:
           path: ${{ matrix.rid }}
 
   release:
-    if: ${{ (github.event_name == 'push' && github.ref == 'refs/heads/master') || (github.event_name == 'workflow_dispatch') }}
+    if: ${{ (github.event_name == 'push' && github.ref == 'refs/heads/uh_yes') || (github.event_name == 'workflow_dispatch') }}
 
     permissions:
       contents: write
